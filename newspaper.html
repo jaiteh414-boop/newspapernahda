@@ -1,0 +1,3226 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Segoe UI Symbol";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>    &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;title&gt;<span lang=AR-SA dir=RTL style='font-family:
+"Arial",sans-serif'>&#1589;&#1581;&#1610;&#1601;&#1577;
+&#1575;&#1604;&#1606;&#1607;&#1590;&#1577;
+&#1575;&#1604;&#1579;&#1602;&#1575;&#1601;&#1610;&#1577;
+&#1576;&#1594;&#1575;&#1605;&#1576;&#1610;&#1575; -
+&#1575;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585; &#1575;&#1604;&#1605;&#1581;&#1604;&#1610;&#1577;
+&#1608;&#1575;&#1604;&#1573;&#1602;&#1604;&#1610;&#1605;&#1610;&#1577;
+&#1608;&#1575;&#1604;&#1593;&#1575;&#1604;&#1605;&#1610;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/title&gt;</p>
+
+<p class=MsoNormal>    &lt;script
+src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;</p>
+
+<p class=MsoNormal>    &lt;style&gt;</p>
+
+<p class=MsoNormal>        @import
+url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&amp;family=Amiri:wght@400;700&amp;family=Doran:wght@300;400;500;600;700&amp;display=swap');</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        body {</p>
+
+<p class=MsoNormal>            font-family: 'Doran', 'Cairo', 'Amiri',
+sans-serif;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .arabic-title {</p>
+
+<p class=MsoNormal>            font-family: 'Doran', sans-serif;</p>
+
+<p class=MsoNormal>            font-weight: 700;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .arabic-content {</p>
+
+<p class=MsoNormal>            font-family: 'Doran', sans-serif;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .news-card {</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .news-card:hover {</p>
+
+<p class=MsoNormal>            transform: translateY(-5px);</p>
+
+<p class=MsoNormal>            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+0 10px 10px -5px rgba(0, 0, 0, 0.04);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .breaking-news {</p>
+
+<p class=MsoNormal>            animation: pulse 2s infinite;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        @keyframes pulse {</p>
+
+<p class=MsoNormal>            0%, 100% { opacity: 1; }</p>
+
+<p class=MsoNormal>            50% { opacity: 0.8; }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .category-tab {</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .category-tab.active {</p>
+
+<p class=MsoNormal>            background: #22c55e;</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        .hero-gradient {</p>
+
+<p class=MsoNormal>            background: #22c55e;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body class=&quot;bg-gray-50&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;!-- Header --&gt;</p>
+
+<p class=MsoNormal>    &lt;header class=&quot;hero-gradient text-white
+shadow-lg&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;container mx-auto px-4
+py-6&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;flex items-center
+justify-between&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;flex items-center
+space-x-4 space-x-reverse&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div&gt;</p>
+
+<p class=MsoNormal>                        &lt;h1 class=&quot;text-3xl
+font-bold arabic-title&quot;&gt;</p>
+
+<p class=MsoNormal>                            <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1589;&#1581;&#1610;&#1601;&#1577;
+&#1575;&#1604;&#1606;&#1607;&#1590;&#1577;
+&#1575;&#1604;&#1579;&#1602;&#1575;&#1601;&#1610;&#1577;
+&#1576;&#1594;&#1575;&#1605;&#1576;&#1610;&#1575;</span></p>
+
+<p class=MsoNormal>                        &lt;/h1&gt;</p>
+
+<p class=MsoNormal>                        &lt;p class=&quot;text-green-200
+text-xs mt-1&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1571;&#1587;&#1587;&#1606;&#1575;
+&#1593;&#1575;&#1605; 2023</span><span dir=LTR></span><span dir=LTR></span>&lt;/p&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;hidden md:flex
+items-center space-x-6 space-x-reverse&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;text-right&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div
+class=&quot;text-sm&quot;&gt;www.alnahda-gambia.com&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;text-xs
+text-green-200&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1576;&#1575;&#1580;&#1608;&#1604;&#1548;
+&#1594;&#1575;&#1605;&#1576;&#1610;&#1575;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;text-right&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;text-sm&quot;
+id=&quot;current-time&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;text-xs
+text-green-200 mt-1&quot; id=&quot;current-date&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/header&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- Admin Panel Toggle --&gt;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;bg-gray-100 border-b&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;container mx-auto px-4
+py-2&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;button id=&quot;admin-toggle&quot;
+class=&quot;bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg
+text-sm font-medium&quot;&gt;</p>
+
+<p class=MsoNormal>                <span lang=AR-SA dir=RTL style='font-family:
+"Arial",sans-serif'>&#1604;&#1608;&#1581;&#1577; &#1575;&#1604;&#1578;&#1581;&#1603;&#1605;</span></p>
+
+<p class=MsoNormal>            &lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- Admin Panel --&gt;</p>
+
+<p class=MsoNormal>    &lt;div id=&quot;admin-panel&quot; class=&quot;bg-white
+border-b shadow-lg hidden&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;container mx-auto px-4
+py-6&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;h3 class=&quot;text-xl font-bold
+text-gray-800 mb-4 arabic-title&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1590;&#1575;&#1601;&#1577;
+&#1582;&#1576;&#1585; &#1580;&#1583;&#1610;&#1583;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/h3&gt;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            &lt;form id=&quot;news-form&quot;
+class=&quot;grid md:grid-cols-2 gap-6&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;div&gt;</p>
+
+<p class=MsoNormal>                    &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1593;&#1606;&#1608;&#1575;&#1606;
+&#1575;&#1604;&#1582;&#1576;&#1585;</span><span dir=LTR></span><span dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                    &lt;input type=&quot;text&quot;
+id=&quot;news-title&quot; class=&quot;w-full px-3 py-2 border border-gray-300
+rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500&quot;
+required&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div&gt;</p>
+
+<p class=MsoNormal>                    &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1578;&#1589;&#1606;&#1610;&#1601;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                    &lt;select id=&quot;news-category&quot;
+class=&quot;w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2
+focus:ring-green-500 focus:border-green-500&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;option
+value=&quot;local&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1605;&#1581;&#1604;&#1610;&#1577;</span><span dir=LTR></span><span dir=LTR></span>&lt;/option&gt;</p>
+
+<p class=MsoNormal>                        &lt;option
+value=&quot;africa&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1571;&#1601;&#1585;&#1610;&#1602;&#1610;&#1575;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/option&gt;</p>
+
+<p class=MsoNormal>                        &lt;option
+value=&quot;world&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1593;&#1575;&#1604;&#1605;&#1610;&#1577;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/option&gt;</p>
+
+<p class=MsoNormal>                        &lt;option
+value=&quot;sports&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1585;&#1610;&#1575;&#1590;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/option&gt;</p>
+
+<p class=MsoNormal>                        &lt;option
+value=&quot;economy&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1575;&#1602;&#1578;&#1589;&#1575;&#1583;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/option&gt;</p>
+
+<p class=MsoNormal>                    &lt;/select&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;md:col-span-2&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1605;&#1604;&#1582;&#1589;
+&#1575;&#1604;&#1582;&#1576;&#1585;</span><span dir=LTR></span><span dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                    &lt;textarea id=&quot;news-summary&quot;
+rows=&quot;3&quot; class=&quot;w-full px-3 py-2 border border-gray-300
+rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500&quot;
+required&gt;&lt;/textarea&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;md:col-span-2&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1606;&#1589;
+&#1575;&#1604;&#1603;&#1575;&#1605;&#1604; &#1604;&#1604;&#1582;&#1576;&#1585;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    &lt;!-- Text Editor Toolbar --&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;border
+border-gray-300 rounded-t-lg bg-gray-50 p-2 flex flex-wrap items-center
+gap-2&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;!-- Font Family --&gt;</p>
+
+<p class=MsoNormal>                        &lt;select id=&quot;font-family&quot;
+class=&quot;text-xs border border-gray-300 rounded px-2 py-1&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;Doran&quot; selected&gt;Doran&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;Cairo&quot;&gt;Cairo&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;Amiri&quot;&gt;Amiri&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;Arial&quot;&gt;Arial&lt;/option&gt;</p>
+
+<p class=MsoNormal>                        &lt;/select&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Font Size --&gt;</p>
+
+<p class=MsoNormal>                        &lt;select id=&quot;font-size&quot;
+class=&quot;text-xs border border-gray-300 rounded px-2 py-1&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;12px&quot;&gt;12px&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;14px&quot; selected&gt;14px&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;16px&quot;&gt;16px&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;18px&quot;&gt;18px&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;20px&quot;&gt;20px&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;24px&quot;&gt;24px&lt;/option&gt;</p>
+
+<p class=MsoNormal>                            &lt;option
+value=&quot;28px&quot;&gt;28px&lt;/option&gt;</p>
+
+<p class=MsoNormal>                        &lt;/select&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;w-px h-6
+bg-gray-300&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Text Formatting --&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;bold-btn&quot; class=&quot;px-2 py-1 text-xs border border-gray-300
+rounded hover:bg-gray-200 font-bold&quot;&gt;</p>
+
+<p class=MsoNormal>                            B</p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;italic-btn&quot; class=&quot;px-2 py-1 text-xs border border-gray-300
+rounded hover:bg-gray-200 italic&quot;&gt;</p>
+
+<p class=MsoNormal>                            I</p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;underline-btn&quot; class=&quot;px-2 py-1 text-xs border
+border-gray-300 rounded hover:bg-gray-200 underline&quot;&gt;</p>
+
+<p class=MsoNormal>                            U</p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;w-px h-6
+bg-gray-300&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Text Color --&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;flex
+items-center&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;label class=&quot;text-xs
+text-gray-600 ml-1&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1604;&#1608;&#1606;
+&#1575;&#1604;&#1606;&#1589;</span><span dir=LTR></span><span dir=LTR></span>:&lt;/label&gt;</p>
+
+<p class=MsoNormal>                            &lt;input type=&quot;color&quot;
+id=&quot;text-color&quot; value=&quot;#000000&quot; class=&quot;w-8 h-6 border
+border-gray-300 rounded cursor-pointer&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Background Color --&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;flex
+items-center&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;label class=&quot;text-xs
+text-gray-600 ml-1&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1604;&#1608;&#1606;
+&#1575;&#1604;&#1582;&#1604;&#1601;&#1610;&#1577;</span><span dir=LTR></span><span
+dir=LTR></span>:&lt;/label&gt;</p>
+
+<p class=MsoNormal>                            &lt;input type=&quot;color&quot;
+id=&quot;bg-color&quot; value=&quot;#ffffff&quot; class=&quot;w-8 h-6 border
+border-gray-300 rounded cursor-pointer&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;w-px h-6
+bg-gray-300&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Text Alignment --&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;align-right&quot; class=&quot;px-2 py-1 text-xs border border-gray-300
+rounded hover:bg-gray-200&quot; title=&quot;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1605;&#1581;&#1575;&#1584;&#1575;&#1577;
+&#1610;&#1605;&#1610;&#1606;</span><span dir=LTR></span><span dir=LTR></span>&quot;&gt;</p>
+
+<p class=MsoNormal>                            <span style='font-family:"Cambria Math",serif'>&#8676;</span></p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;align-center&quot; class=&quot;px-2 py-1 text-xs border
+border-gray-300 rounded hover:bg-gray-200&quot; title=&quot;<span lang=AR-SA
+dir=RTL style='font-family:"Arial",sans-serif'>&#1578;&#1608;&#1587;&#1610;&#1591;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;&gt;</p>
+
+<p class=MsoNormal>                            <span style='font-family:"Cambria Math",serif'>&#8660;</span></p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;align-left&quot; class=&quot;px-2 py-1 text-xs border border-gray-300
+rounded hover:bg-gray-200&quot; title=&quot;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1605;&#1581;&#1575;&#1584;&#1575;&#1577;
+&#1610;&#1587;&#1575;&#1585;</span><span dir=LTR></span><span dir=LTR></span>&quot;&gt;</p>
+
+<p class=MsoNormal>                            <span style='font-family:"Cambria Math",serif'>&#8677;</span></p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;w-px h-6
+bg-gray-300&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Lists --&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;bullet-list&quot; class=&quot;px-2 py-1 text-xs border border-gray-300
+rounded hover:bg-gray-200&quot; title=&quot;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1602;&#1575;&#1574;&#1605;&#1577;
+&#1606;&#1602;&#1591;&#1610;&#1577;</span><span dir=LTR></span><span dir=LTR></span>&quot;&gt;</p>
+
+<p class=MsoNormal>                            •</p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;number-list&quot; class=&quot;px-2 py-1 text-xs border border-gray-300
+rounded hover:bg-gray-200&quot; title=&quot;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1602;&#1575;&#1574;&#1605;&#1577;
+&#1605;&#1585;&#1602;&#1605;&#1577;</span><span dir=LTR></span><span dir=LTR></span>&quot;&gt;</p>
+
+<p class=MsoNormal>                            1.</p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;w-px h-6
+bg-gray-300&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Clear Formatting --&gt;</p>
+
+<p class=MsoNormal>                        &lt;button type=&quot;button&quot;
+id=&quot;clear-format&quot; class=&quot;px-2 py-1 text-xs border
+border-gray-300 rounded hover:bg-gray-200 text-red-600&quot; title=&quot;<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1605;&#1587;&#1581;
+&#1575;&#1604;&#1578;&#1606;&#1587;&#1610;&#1602;</span><span dir=LTR></span><span
+dir=LTR></span>&quot;&gt;</p>
+
+<p class=MsoNormal>                            <span style='font-family:"Segoe UI Symbol",sans-serif'>&#10005;</span></p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    &lt;!-- Rich Text Editor --&gt;</p>
+
+<p class=MsoNormal>                    &lt;div id=&quot;news-content&quot;
+contenteditable=&quot;true&quot; class=&quot;w-full min-h-48 px-3 py-2 border
+border-gray-300 border-t-0 rounded-b-lg focus:ring-2 focus:ring-green-500
+focus:border-green-500 bg-white overflow-y-auto&quot; style=&quot;font-family:
+'Doran'; font-size: 14px; text-align: right; direction: rtl;&quot;
+placeholder=&quot;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1575;&#1603;&#1578;&#1576;
+&#1575;&#1604;&#1606;&#1589; &#1575;&#1604;&#1603;&#1575;&#1605;&#1604;
+&#1604;&#1604;&#1582;&#1576;&#1585; &#1607;&#1606;&#1575;</span><span dir=LTR></span><span
+dir=LTR></span>...&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    &lt;!-- Hidden textarea for form
+submission --&gt;</p>
+
+<p class=MsoNormal>                    &lt;textarea
+id=&quot;news-content-hidden&quot; class=&quot;hidden&quot;
+required&gt;&lt;/textarea&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;!-- Media Upload Section --&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;md:col-span-2 border-t
+pt-6&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;h4 class=&quot;text-lg font-semibold
+text-gray-800 mb-4 arabic-title&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1590;&#1575;&#1601;&#1577;
+&#1575;&#1604;&#1608;&#1587;&#1575;&#1574;&#1591;
+(&#1575;&#1582;&#1578;&#1610;&#1575;&#1585;&#1610;)</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/h4&gt;</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    &lt;!-- Image Upload --&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;mb-6&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1590;&#1575;&#1601;&#1577;
+&#1589;&#1608;&#1585;</span><span dir=LTR></span><span dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;border-2
+border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-green-400
+transition-colors&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;input type=&quot;file&quot;
+id=&quot;news-images&quot; multiple accept=&quot;image/*&quot;
+class=&quot;hidden&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;button
+type=&quot;button&quot;
+onclick=&quot;document.getElementById('news-images').click()&quot;
+class=&quot;bg-green-100 hover:bg-green-200 text-green-700 px-4 py-2 rounded-lg
+font-medium mb-2&quot;&gt;</p>
+
+<p class=MsoNormal>                                <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1582;&#1578;&#1585;
+&#1575;&#1604;&#1589;&#1608;&#1585;</span></p>
+
+<p class=MsoNormal>                            &lt;/button&gt;</p>
+
+<p class=MsoNormal>                            &lt;p class=&quot;text-sm
+text-gray-500&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1571;&#1608;
+&#1575;&#1587;&#1581;&#1576; &#1575;&#1604;&#1589;&#1608;&#1585;
+&#1607;&#1606;&#1575;</span><span dir=LTR></span><span dir=LTR></span> (PNG,
+JPG, GIF)&lt;/p&gt;</p>
+
+<p class=MsoNormal>                            &lt;div
+id=&quot;image-preview&quot; class=&quot;mt-4 grid grid-cols-2 md:grid-cols-4
+gap-4&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    &lt;!-- Video Upload --&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;mb-6&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1590;&#1575;&#1601;&#1577;
+&#1601;&#1610;&#1583;&#1610;&#1608;</span><span dir=LTR></span><span dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;border-2
+border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-green-400
+transition-colors&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;input type=&quot;file&quot;
+id=&quot;news-video&quot; accept=&quot;video/*&quot;
+class=&quot;hidden&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;button
+type=&quot;button&quot;
+onclick=&quot;document.getElementById('news-video').click()&quot;
+class=&quot;bg-blue-100 hover:bg-blue-200 text-blue-700 px-4 py-2 rounded-lg
+font-medium mb-2&quot;&gt;</p>
+
+<p class=MsoNormal>                                <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1582;&#1578;&#1585;
+&#1601;&#1610;&#1583;&#1610;&#1608;</span></p>
+
+<p class=MsoNormal>                            &lt;/button&gt;</p>
+
+<p class=MsoNormal>                            &lt;p class=&quot;text-sm
+text-gray-500&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1571;&#1608;
+&#1575;&#1587;&#1581;&#1576; &#1575;&#1604;&#1601;&#1610;&#1583;&#1610;&#1608;
+&#1607;&#1606;&#1575;</span><span dir=LTR></span><span dir=LTR></span> (MP4,
+MOV, AVI)&lt;/p&gt;</p>
+
+<p class=MsoNormal>                            &lt;div
+id=&quot;video-preview&quot; class=&quot;mt-4&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    &lt;!-- YouTube Link --&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;mb-4&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1585;&#1575;&#1576;&#1591;
+&#1610;&#1608;&#1578;&#1610;&#1608;&#1576;
+(&#1575;&#1582;&#1578;&#1610;&#1575;&#1585;&#1610;)</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                        &lt;input type=&quot;url&quot;
+id=&quot;youtube-link&quot;
+placeholder=&quot;https://www.youtube.com/watch?v=...&quot; class=&quot;w-full
+px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500
+focus:border-green-500&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;p class=&quot;text-xs
+text-gray-500 mt-1&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1610;&#1605;&#1603;&#1606;&#1603;
+&#1573;&#1590;&#1575;&#1601;&#1577; &#1585;&#1575;&#1576;&#1591;
+&#1601;&#1610;&#1583;&#1610;&#1608; &#1610;&#1608;&#1578;&#1610;&#1608;&#1576;
+&#1576;&#1583;&#1604;&#1575;&#1611; &#1605;&#1606; &#1585;&#1601;&#1593; &#1601;&#1610;&#1583;&#1610;&#1608;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/p&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div&gt;</p>
+
+<p class=MsoNormal>                    &lt;label class=&quot;block text-sm
+font-medium text-gray-700 mb-2&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1606;&#1608;&#1593;
+&#1575;&#1604;&#1582;&#1576;&#1585;</span><span dir=LTR></span><span dir=LTR></span>&lt;/label&gt;</p>
+
+<p class=MsoNormal>                    &lt;select id=&quot;news-type&quot;
+class=&quot;w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2
+focus:ring-green-500 focus:border-green-500&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;option
+value=&quot;regular&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1582;&#1576;&#1585;
+&#1593;&#1575;&#1583;&#1610;</span><span dir=LTR></span><span dir=LTR></span>&lt;/option&gt;</p>
+
+<p class=MsoNormal>                        &lt;option
+value=&quot;featured&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1582;&#1576;&#1585;
+&#1605;&#1605;&#1610;&#1586;</span><span dir=LTR></span><span dir=LTR></span>&lt;/option&gt;</p>
+
+<p class=MsoNormal>                    &lt;/select&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;div class=&quot;flex items-end space-x-3
+space-x-reverse&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;button type=&quot;submit&quot;
+class=&quot;bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg
+font-medium&quot;&gt;</p>
+
+<p class=MsoNormal>                        <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1590;&#1575;&#1601;&#1577;
+&#1575;&#1604;&#1582;&#1576;&#1585;</span></p>
+
+<p class=MsoNormal>                    &lt;/button&gt;</p>
+
+<p class=MsoNormal>                    &lt;button type=&quot;button&quot;
+id=&quot;cancel-edit&quot; class=&quot;bg-gray-500 hover:bg-gray-600 text-white
+px-6 py-2 rounded-lg font-medium hidden&quot;&gt;</p>
+
+<p class=MsoNormal>                        <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1604;&#1594;&#1575;&#1569;
+&#1575;&#1604;&#1578;&#1581;&#1585;&#1610;&#1585;</span></p>
+
+<p class=MsoNormal>                    &lt;/button&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/form&gt;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            &lt;!-- News Management --&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;mt-8&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;h4 class=&quot;text-lg font-bold
+text-gray-800 mb-4 arabic-title&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1583;&#1575;&#1585;&#1577;
+&#1575;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1575;&#1604;&#1605;&#1608;&#1580;&#1608;&#1583;&#1577;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/h4&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;bg-gray-50 rounded-lg
+p-4 max-h-60 overflow-y-auto&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div id=&quot;news-list&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;!-- News list will be populated
+by JavaScript --&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- Navigation Tabs --&gt;</p>
+
+<p class=MsoNormal>    &lt;nav class=&quot;bg-white shadow-sm
+border-b&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;container mx-auto px-4&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;flex space-x-1
+space-x-reverse overflow-x-auto py-4&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;button class=&quot;category-tab active
+px-6 py-2 rounded-full text-sm font-medium whitespace-nowrap&quot;
+data-category=&quot;all&quot;&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1580;&#1605;&#1610;&#1593;
+&#1575;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>                &lt;button class=&quot;category-tab px-6
+py-2 rounded-full text-sm font-medium whitespace-nowrap bg-gray-100
+text-gray-700 hover:bg-gray-200&quot; data-category=&quot;local&quot;&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1605;&#1581;&#1604;&#1610;&#1577;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>                &lt;button class=&quot;category-tab px-6
+py-2 rounded-full text-sm font-medium whitespace-nowrap bg-gray-100
+text-gray-700 hover:bg-gray-200&quot; data-category=&quot;africa&quot;&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1571;&#1601;&#1585;&#1610;&#1602;&#1610;&#1575;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>                &lt;button class=&quot;category-tab px-6
+py-2 rounded-full text-sm font-medium whitespace-nowrap bg-gray-100
+text-gray-700 hover:bg-gray-200&quot; data-category=&quot;world&quot;&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1593;&#1575;&#1604;&#1605;&#1610;&#1577;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>                &lt;button class=&quot;category-tab px-6
+py-2 rounded-full text-sm font-medium whitespace-nowrap bg-gray-100
+text-gray-700 hover:bg-gray-200&quot; data-category=&quot;sports&quot;&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1585;&#1610;&#1575;&#1590;&#1577;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>                &lt;button class=&quot;category-tab px-6 py-2
+rounded-full text-sm font-medium whitespace-nowrap bg-gray-100 text-gray-700
+hover:bg-gray-200&quot; data-category=&quot;economy&quot;&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1602;&#1578;&#1589;&#1575;&#1583;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/nav&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- Main Content --&gt;</p>
+
+<p class=MsoNormal>    &lt;main class=&quot;container mx-auto px-4
+py-8&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;!-- Home Page Content --&gt;</p>
+
+<p class=MsoNormal>        &lt;div id=&quot;home-page&quot;&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            &lt;!-- Featured News --&gt;</p>
+
+<p class=MsoNormal>            &lt;section class=&quot;mb-12&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;h2 class=&quot;text-2xl font-bold
+text-gray-800 mb-6 flex items-center arabic-title&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;span class=&quot;bg-green-500 w-1
+h-8 ml-3&quot;&gt;&lt;/span&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1575;&#1604;&#1585;&#1574;&#1610;&#1587;&#1610;&#1577;</span></p>
+
+<p class=MsoNormal>                &lt;/h2&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;grid md:grid-cols-2
+lg:grid-cols-3 gap-6&quot; id=&quot;featured-news&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;!-- Featured news will be populated
+by JavaScript --&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;!-- News Grid --&gt;</p>
+
+<p class=MsoNormal>            &lt;section&gt;</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;grid md:grid-cols-2
+lg:grid-cols-3 gap-6&quot; id=&quot;news-grid&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;!-- News articles will be populated
+by JavaScript --&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/section&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            &lt;!-- Load More Button --&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;text-center mt-12&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;button id=&quot;load-more&quot;
+class=&quot;bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-lg
+font-medium transition-colors&quot;&gt;</p>
+
+<p class=MsoNormal>                    <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1578;&#1581;&#1605;&#1610;&#1604;
+&#1575;&#1604;&#1605;&#1586;&#1610;&#1583; &#1605;&#1606;
+&#1575;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        &lt;!-- Article Page --&gt;</p>
+
+<p class=MsoNormal>        &lt;div id=&quot;article-page&quot;
+class=&quot;hidden&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;max-w-4xl mx-auto&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;!-- Back Button --&gt;</p>
+
+<p class=MsoNormal>                &lt;button id=&quot;back-to-home&quot;
+class=&quot;flex items-center text-green-600 hover:text-green-800 mb-6
+font-medium&quot;&gt;</p>
+
+<p class=MsoNormal>                    &#8592; <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1593;&#1608;&#1583;&#1577;
+&#1604;&#1604;&#1585;&#1574;&#1610;&#1587;&#1610;&#1577;</span></p>
+
+<p class=MsoNormal>                &lt;/button&gt;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                &lt;!-- Article Content --&gt;</p>
+
+<p class=MsoNormal>                &lt;article class=&quot;bg-white rounded-xl
+shadow-lg overflow-hidden&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;p-8&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;!-- Article Header --&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;mb-6&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;div class=&quot;flex
+items-center justify-between mb-4&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;span
+id=&quot;article-category&quot; class=&quot;inline-block px-3 py-1
+bg-yellow-100 text-yellow-800 text-sm rounded-full&quot;&gt;&lt;/span&gt;</p>
+
+<p class=MsoNormal>                                &lt;span
+id=&quot;article-time&quot; class=&quot;text-sm
+text-gray-500&quot;&gt;&lt;/span&gt;</p>
+
+<p class=MsoNormal>                            &lt;/div&gt;</p>
+
+<p class=MsoNormal>                            &lt;h1
+id=&quot;article-title&quot; class=&quot;text-3xl font-bold text-gray-800
+leading-tight arabic-title mb-4&quot;&gt;&lt;/h1&gt;</p>
+
+<p class=MsoNormal>                            &lt;p
+id=&quot;article-summary&quot; class=&quot;text-lg text-gray-600
+leading-relaxed arabic-content&quot;&gt;&lt;/p&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Article Media --&gt;</p>
+
+<p class=MsoNormal>                        &lt;div id=&quot;article-media&quot;
+class=&quot;mb-8&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Article Body --&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;prose prose-lg
+max-w-none&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;div
+id=&quot;article-content&quot; class=&quot;text-gray-700 leading-relaxed
+arabic-content whitespace-pre-line&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        &lt;!-- Article Footer --&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;mt-8 pt-6
+border-t border-gray-200&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;div class=&quot;flex
+items-center justify-between&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;div class=&quot;text-sm
+text-gray-500&quot;&gt;</p>
+
+<p class=MsoNormal>                                    <span lang=AR-SA
+dir=RTL style='font-family:"Arial",sans-serif'>&#1606;&#1615;&#1588;&#1585;
+&#1601;&#1610;: &#1589;&#1581;&#1610;&#1601;&#1577;
+&#1575;&#1604;&#1606;&#1607;&#1590;&#1577; &#1575;&#1604;&#1579;&#1602;&#1575;&#1601;&#1610;&#1577;
+&#1576;&#1594;&#1575;&#1605;&#1576;&#1610;&#1575;</span></p>
+
+<p class=MsoNormal>                                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                                &lt;div class=&quot;flex
+space-x-4 space-x-reverse&quot;&gt;</p>
+
+<p class=MsoNormal>                                    &lt;button
+class=&quot;text-green-600 hover:text-green-800 text-sm&quot;&gt;<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1605;&#1588;&#1575;&#1585;&#1603;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/button&gt;</p>
+
+<p class=MsoNormal>                                    &lt;button
+class=&quot;text-green-600 hover:text-green-800 text-sm&quot;&gt;<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1591;&#1576;&#1575;&#1593;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/button&gt;</p>
+
+<p class=MsoNormal>                                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                            &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/article&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/main&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;!-- Footer --&gt;</p>
+
+<p class=MsoNormal>    &lt;footer class=&quot;bg-gray-800 text-white
+mt-16&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;container mx-auto px-4
+py-12&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;grid md:grid-cols-4
+gap-8&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;div&gt;</p>
+
+<p class=MsoNormal>                    &lt;h3 class=&quot;text-lg font-bold
+mb-4 arabic-title&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1589;&#1581;&#1610;&#1601;&#1577;
+&#1575;&#1604;&#1606;&#1607;&#1590;&#1577;
+&#1575;&#1604;&#1579;&#1602;&#1575;&#1601;&#1610;&#1577;
+&#1576;&#1594;&#1575;&#1605;&#1576;&#1610;&#1575;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/h3&gt;</p>
+
+<p class=MsoNormal>                    &lt;p class=&quot;text-gray-300
+text-sm&quot;&gt;</p>
+
+<p class=MsoNormal>                        <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1605;&#1589;&#1583;&#1585;&#1603;
+&#1575;&#1604;&#1605;&#1608;&#1579;&#1608;&#1602;
+&#1604;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1575;&#1604;&#1605;&#1581;&#1604;&#1610;&#1577;
+&#1575;&#1604;&#1594;&#1575;&#1605;&#1576;&#1610;&#1577; &#1608;&#1575;&#1604;&#1573;&#1602;&#1604;&#1610;&#1605;&#1610;&#1577;
+&#1575;&#1604;&#1571;&#1601;&#1585;&#1610;&#1602;&#1610;&#1577;
+&#1608;&#1575;&#1604;&#1593;&#1575;&#1604;&#1605;&#1610;&#1577;.
+&#1606;&#1602;&#1583;&#1605; &#1604;&#1603; &#1570;&#1582;&#1585;
+&#1575;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1608;&#1575;&#1604;&#1578;&#1591;&#1608;&#1585;&#1575;&#1578;
+&#1593;&#1604;&#1609; &#1605;&#1583;&#1575;&#1585;
+&#1575;&#1604;&#1587;&#1575;&#1593;&#1577;</span><span dir=LTR></span><span
+dir=LTR></span>.</p>
+
+<p class=MsoNormal>                    &lt;/p&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;div&gt;</p>
+
+<p class=MsoNormal>                    &lt;h4 class=&quot;font-semibold mb-4
+arabic-title&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1571;&#1602;&#1587;&#1575;&#1605;
+&#1575;&#1604;&#1571;&#1582;&#1576;&#1575;&#1585;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/h4&gt;</p>
+
+<p class=MsoNormal>                    &lt;ul class=&quot;space-y-2 text-sm
+text-gray-300&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;li&gt;&lt;a href=&quot;#&quot;
+class=&quot;hover:text-white&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1605;&#1581;&#1604;&#1610;&#1577;</span><span dir=LTR></span><span dir=LTR></span>&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                        &lt;li&gt;&lt;a href=&quot;#&quot;
+class=&quot;hover:text-white&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1571;&#1601;&#1585;&#1610;&#1602;&#1610;&#1575;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                        &lt;li&gt;&lt;a href=&quot;#&quot;
+class=&quot;hover:text-white&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1571;&#1582;&#1576;&#1575;&#1585;
+&#1593;&#1575;&#1604;&#1605;&#1610;&#1577;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                        &lt;li&gt;&lt;a href=&quot;#&quot;
+class=&quot;hover:text-white&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1585;&#1610;&#1575;&#1590;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                        &lt;li&gt;&lt;a href=&quot;#&quot;
+class=&quot;hover:text-white&quot;&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1602;&#1578;&#1589;&#1575;&#1583;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/a&gt;&lt;/li&gt;</p>
+
+<p class=MsoNormal>                    &lt;/ul&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;div&gt;</p>
+
+<p class=MsoNormal>                    &lt;h4 class=&quot;font-semibold mb-4
+arabic-title&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1578;&#1608;&#1575;&#1589;&#1604;
+&#1605;&#1593;&#1606;&#1575;</span><span dir=LTR></span><span dir=LTR></span>&lt;/h4&gt;</p>
+
+<p class=MsoNormal>                    &lt;ul class=&quot;space-y-2 text-sm
+text-gray-300&quot;&gt;</p>
+
+<p class=MsoNormal>                       
+&lt;li&gt;www.alnahda-gambia.com&lt;/li&gt;</p>
+
+<p class=MsoNormal>                       
+&lt;li&gt;alnahdaculturenews@gmail.com&lt;/li&gt;</p>
+
+<p class=MsoNormal>                        &lt;li&gt;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1576;&#1575;&#1580;&#1608;&#1604;&#1548;
+&#1594;&#1575;&#1605;&#1576;&#1610;&#1575;</span><span dir=LTR></span><span
+dir=LTR></span>&lt;/li&gt;</p>
+
+<p class=MsoNormal>                    &lt;/ul&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;div&gt;</p>
+
+<p class=MsoNormal>                    &lt;h4 class=&quot;font-semibold mb-4
+arabic-title&quot;&gt;<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1578;&#1575;&#1576;&#1593;&#1606;&#1575;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/h4&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;flex space-x-4
+space-x-reverse&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;a
+href=&quot;https://www.facebook.com/share/1CEuJZo8wc/?mibextid=wwXIfr&quot;
+target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;
+class=&quot;bg-blue-600 p-2 rounded-full hover:bg-blue-700
+transition-colors&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;svg class=&quot;w-5 h-5&quot;
+fill=&quot;currentColor&quot; viewBox=&quot;0 0 24 24&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;path d=&quot;M24
+12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125
+11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0
+2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532
+3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z&quot;/&gt;</p>
+
+<p class=MsoNormal>                            &lt;/svg&gt;</p>
+
+<p class=MsoNormal>                        &lt;/a&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;border-t border-gray-700
+mt-8 pt-8 text-center text-sm text-gray-400&quot;&gt;</p>
+
+<p class=MsoNormal>                &lt;p&gt;&amp;copy; 2023 <span lang=AR-SA
+dir=RTL style='font-family:"Arial",sans-serif'>&#1589;&#1581;&#1610;&#1601;&#1577;
+&#1575;&#1604;&#1606;&#1607;&#1590;&#1577;
+&#1575;&#1604;&#1579;&#1602;&#1575;&#1601;&#1610;&#1577;
+&#1576;&#1594;&#1575;&#1605;&#1576;&#1610;&#1575;. &#1580;&#1605;&#1610;&#1593;
+&#1575;&#1604;&#1581;&#1602;&#1608;&#1602;
+&#1605;&#1581;&#1601;&#1608;&#1592;&#1577;</span><span dir=LTR></span><span
+dir=LTR></span>.&lt;/p&gt;</p>
+
+<p class=MsoNormal>            &lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/footer&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;script&gt;</p>
+
+<p class=MsoNormal>        // Sample news data - Load from localStorage if
+available</p>
+
+<p class=MsoNormal>        let newsData =
+JSON.parse(localStorage.getItem('gambiaNewsData')) || {</p>
+
+<p class=MsoNormal>            featured: [],</p>
+
+<p class=MsoNormal>            regular: []</p>
+
+<p class=MsoNormal>        };</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        let currentCategory = 'all';</p>
+
+<p class=MsoNormal>        let displayedNews = 6;</p>
+
+<p class=MsoNormal>        let nextNewsId = Math.max(...newsData.featured.map(n
+=&gt; n.id), ...newsData.regular.map(n =&gt; n.id)) + 1;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Save news data to localStorage</p>
+
+<p class=MsoNormal>        function saveNewsData() {</p>
+
+<p class=MsoNormal>            localStorage.setItem('gambiaNewsData',
+JSON.stringify(newsData));</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Media handling variables</p>
+
+<p class=MsoNormal>        let selectedImages = [];</p>
+
+<p class=MsoNormal>        let selectedVideo = null;</p>
+
+<p class=MsoNormal>        let editingNewsId = null;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Extract YouTube video ID from URL</p>
+
+<p class=MsoNormal>        function extractYouTubeId(url) {</p>
+
+<p class=MsoNormal>            const regExp =
+/^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&amp;v=)([^#&amp;?]*).*/;</p>
+
+<p class=MsoNormal>            const match = url.match(regExp);</p>
+
+<p class=MsoNormal>            return (match &amp;&amp; match[2].length === 11)
+? match[2] : null;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Convert file to base64</p>
+
+<p class=MsoNormal>        function fileToBase64(file) {</p>
+
+<p class=MsoNormal>            return new Promise((resolve, reject) =&gt; {</p>
+
+<p class=MsoNormal>                const reader = new FileReader();</p>
+
+<p class=MsoNormal>                reader.readAsDataURL(file);</p>
+
+<p class=MsoNormal>                reader.onload = () =&gt;
+resolve(reader.result);</p>
+
+<p class=MsoNormal>                reader.onerror = error =&gt; reject(error);</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Handle image selection</p>
+
+<p class=MsoNormal>        async function handleImageSelection(files) {</p>
+
+<p class=MsoNormal>            selectedImages = [];</p>
+
+<p class=MsoNormal>            const preview = document.getElementById('image-preview');</p>
+
+<p class=MsoNormal>            preview.innerHTML = '';</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            for (let file of files) {</p>
+
+<p class=MsoNormal>                if (file.type.startsWith('image/')) {</p>
+
+<p class=MsoNormal>                    try {</p>
+
+<p class=MsoNormal>                        const base64 = await
+fileToBase64(file);</p>
+
+<p class=MsoNormal>                        selectedImages.push(base64);</p>
+
+<p class=MsoNormal>                        </p>
+
+<p class=MsoNormal>                        const imgDiv =
+document.createElement('div');</p>
+
+<p class=MsoNormal>                        imgDiv.className = 'relative';</p>
+
+<p class=MsoNormal>                        imgDiv.innerHTML = `</p>
+
+<p class=MsoNormal>                            &lt;img
+src=&quot;${base64}&quot; class=&quot;w-full h-24 object-cover
+rounded-lg&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;button
+onclick=&quot;removeImage(${selectedImages.length - 1})&quot;
+class=&quot;absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-6 h-6
+text-xs hover:bg-red-600&quot;&gt;×&lt;/button&gt;</p>
+
+<p class=MsoNormal>                        `;</p>
+
+<p class=MsoNormal>                        preview.appendChild(imgDiv);</p>
+
+<p class=MsoNormal>                    } catch (error) {</p>
+
+<p class=MsoNormal>                        console.error('Error processing
+image:', error);</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Handle video selection</p>
+
+<p class=MsoNormal>        async function handleVideoSelection(file) {</p>
+
+<p class=MsoNormal>            if (file &amp;&amp;
+file.type.startsWith('video/')) {</p>
+
+<p class=MsoNormal>                try {</p>
+
+<p class=MsoNormal>                    selectedVideo = await fileToBase64(file);</p>
+
+<p class=MsoNormal>                    const preview =
+document.getElementById('video-preview');</p>
+
+<p class=MsoNormal>                    preview.innerHTML = `</p>
+
+<p class=MsoNormal>                        &lt;div
+class=&quot;relative&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;video
+src=&quot;${selectedVideo}&quot; class=&quot;w-full h-32 object-cover
+rounded-lg&quot; controls&gt;&lt;/video&gt;</p>
+
+<p class=MsoNormal>                            &lt;button
+onclick=&quot;removeVideo()&quot; class=&quot;absolute -top-2 -right-2
+bg-red-500 text-white rounded-full w-6 h-6 text-xs
+hover:bg-red-600&quot;&gt;×&lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    `;</p>
+
+<p class=MsoNormal>                } catch (error) {</p>
+
+<p class=MsoNormal>                    console.error('Error processing video:',
+error);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Remove image</p>
+
+<p class=MsoNormal>        function removeImage(index) {</p>
+
+<p class=MsoNormal>            selectedImages.splice(index, 1);</p>
+
+<p class=MsoNormal>            const preview =
+document.getElementById('image-preview');</p>
+
+<p class=MsoNormal>            preview.children[index].remove();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Remove video</p>
+
+<p class=MsoNormal>        function removeVideo() {</p>
+
+<p class=MsoNormal>            selectedVideo = null;</p>
+
+<p class=MsoNormal>            document.getElementById('video-preview').innerHTML
+= '';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Open image modal</p>
+
+<p class=MsoNormal>        function openImageModal(imageSrc) {</p>
+
+<p class=MsoNormal>            const modal = document.createElement('div');</p>
+
+<p class=MsoNormal>            modal.className = 'fixed inset-0 bg-black
+bg-opacity-75 flex items-center justify-center z-50';</p>
+
+<p class=MsoNormal>            modal.innerHTML = `</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;relative max-w-4xl
+max-h-full p-4&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;img src=&quot;${imageSrc}&quot;
+class=&quot;max-w-full max-h-full object-contain rounded-lg&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;button
+onclick=&quot;this.parentElement.parentElement.remove()&quot;
+class=&quot;absolute top-2 right-2 bg-white text-black rounded-full w-8 h-8
+hover:bg-gray-200&quot;&gt;×&lt;/button&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            `;</p>
+
+<p class=MsoNormal>            document.body.appendChild(modal);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Add or update news</p>
+
+<p class=MsoNormal>        function addOrUpdateNews(title, summary, content,
+category, type, images = [], video = null, youtubeId = null) {</p>
+
+<p class=MsoNormal>            if (editingNewsId) {</p>
+
+<p class=MsoNormal>                // Update existing news</p>
+
+<p class=MsoNormal>                const updateNews = (newsArray) =&gt; {</p>
+
+<p class=MsoNormal>                    const index = newsArray.findIndex(news
+=&gt; news.id === editingNewsId);</p>
+
+<p class=MsoNormal>                    if (index !== -1) {</p>
+
+<p class=MsoNormal>                        newsArray[index] = {</p>
+
+<p class=MsoNormal>                            ...newsArray[index],</p>
+
+<p class=MsoNormal>                            title: title,</p>
+
+<p class=MsoNormal>                            summary: summary,</p>
+
+<p class=MsoNormal>                            content: content,</p>
+
+<p class=MsoNormal>                            category: category,</p>
+
+<p class=MsoNormal>                            images: images,</p>
+
+<p class=MsoNormal>                            video: video,</p>
+
+<p class=MsoNormal>                            youtubeId: youtubeId,</p>
+
+<p class=MsoNormal>                            featured: type === 'featured',</p>
+
+<p class=MsoNormal>                            time: newsArray[index].time +
+&quot; (<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1605;&#1581;&#1583;&#1579;</span><span
+dir=LTR></span><span dir=LTR></span>)&quot;</p>
+
+<p class=MsoNormal>                        };</p>
+
+<p class=MsoNormal>                        return true;</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                    return false;</p>
+
+<p class=MsoNormal>                };</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Try to find and update in featured news
+first</p>
+
+<p class=MsoNormal>                if (!updateNews(newsData.featured)) {</p>
+
+<p class=MsoNormal>                    updateNews(newsData.regular);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // If changing between featured and regular,
+move the news</p>
+
+<p class=MsoNormal>                const allNews = [...newsData.featured,
+...newsData.regular];</p>
+
+<p class=MsoNormal>                const updatedNews = allNews.find(news =&gt;
+news.id === editingNewsId);</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                if (updatedNews) {</p>
+
+<p class=MsoNormal>                    // Remove from current location</p>
+
+<p class=MsoNormal>                    newsData.featured =
+newsData.featured.filter(news =&gt; news.id !== editingNewsId);</p>
+
+<p class=MsoNormal>                    newsData.regular =
+newsData.regular.filter(news =&gt; news.id !== editingNewsId);</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    // Add to correct location</p>
+
+<p class=MsoNormal>                    if (type === 'featured') {</p>
+
+<p class=MsoNormal>                        newsData.featured.unshift(updatedNews);</p>
+
+<p class=MsoNormal>                    } else {</p>
+
+<p class=MsoNormal>                       
+newsData.regular.unshift(updatedNews);</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                editingNewsId = null;</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                // Add new news</p>
+
+<p class=MsoNormal>                const newNews = {</p>
+
+<p class=MsoNormal>                    id: nextNewsId++,</p>
+
+<p class=MsoNormal>                    title: title,</p>
+
+<p class=MsoNormal>                    summary: summary,</p>
+
+<p class=MsoNormal>                    content: content,</p>
+
+<p class=MsoNormal>                    category: category,</p>
+
+<p class=MsoNormal>                    time: &quot;<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1570;&#1606;</span><span
+dir=LTR></span><span dir=LTR></span>&quot;,</p>
+
+<p class=MsoNormal>                    images: images,</p>
+
+<p class=MsoNormal>                    video: video,</p>
+
+<p class=MsoNormal>                    youtubeId: youtubeId,</p>
+
+<p class=MsoNormal>                    featured: type === 'featured'</p>
+
+<p class=MsoNormal>                };</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                if (type === 'featured') {</p>
+
+<p class=MsoNormal>                    newsData.featured.unshift(newNews);</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    newsData.regular.unshift(newNews);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            saveNewsData();</p>
+
+<p class=MsoNormal>            refreshNewsDisplay();</p>
+
+<p class=MsoNormal>            updateNewsList();</p>
+
+<p class=MsoNormal>            resetForm();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Reset form to add mode</p>
+
+<p class=MsoNormal>        function resetForm() {</p>
+
+<p class=MsoNormal>            editingNewsId = null;</p>
+
+<p class=MsoNormal>            document.querySelector('#admin-panel
+h3').textContent = '<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1573;&#1590;&#1575;&#1601;&#1577;
+&#1582;&#1576;&#1585; &#1580;&#1583;&#1610;&#1583;</span><span dir=LTR></span><span
+dir=LTR></span>';</p>
+
+<p class=MsoNormal>            document.querySelector('#news-form
+button[type=&quot;submit&quot;]').textContent = '<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1573;&#1590;&#1575;&#1601;&#1577;
+&#1575;&#1604;&#1582;&#1576;&#1585;</span><span dir=LTR></span><span dir=LTR></span>';</p>
+
+<p class=MsoNormal>           
+document.getElementById('cancel-edit').classList.add('hidden');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Cancel editing</p>
+
+<p class=MsoNormal>        function cancelEdit() {</p>
+
+<p class=MsoNormal>            // Clear form</p>
+
+<p class=MsoNormal>            document.getElementById('news-form').reset();</p>
+
+<p class=MsoNormal>            setEditorContent('');</p>
+
+<p class=MsoNormal>            selectedImages = [];</p>
+
+<p class=MsoNormal>            selectedVideo = null;</p>
+
+<p class=MsoNormal>           
+document.getElementById('image-preview').innerHTML = '';</p>
+
+<p class=MsoNormal>            document.getElementById('video-preview').innerHTML
+= '';</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Reset form state</p>
+
+<p class=MsoNormal>            resetForm();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Edit news</p>
+
+<p class=MsoNormal>        function editNews(id) {</p>
+
+<p class=MsoNormal>            const allNews = [...newsData.featured, ...newsData.regular];</p>
+
+<p class=MsoNormal>            const newsToEdit = allNews.find(news =&gt;
+news.id === id);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (newsToEdit) {</p>
+
+<p class=MsoNormal>                editingNewsId = id;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Fill form with existing data</p>
+
+<p class=MsoNormal>                document.getElementById('news-title').value
+= newsToEdit.title;</p>
+
+<p class=MsoNormal>               
+document.getElementById('news-summary').value = newsToEdit.summary;</p>
+
+<p class=MsoNormal>                setEditorContent(newsToEdit.content || '');</p>
+
+<p class=MsoNormal>                document.getElementById('news-category').value
+= newsToEdit.category;</p>
+
+<p class=MsoNormal>                document.getElementById('news-type').value =
+newsToEdit.featured ? 'featured' : 'regular';</p>
+
+<p class=MsoNormal>               
+document.getElementById('youtube-link').value = newsToEdit.youtubeId ?
+`https://www.youtube.com/watch?v=${newsToEdit.youtubeId}` : '';</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Load existing media</p>
+
+<p class=MsoNormal>                selectedImages = newsToEdit.images || [];</p>
+
+<p class=MsoNormal>                selectedVideo = newsToEdit.video || null;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Update image preview</p>
+
+<p class=MsoNormal>                const imagePreview =
+document.getElementById('image-preview');</p>
+
+<p class=MsoNormal>                imagePreview.innerHTML = '';</p>
+
+<p class=MsoNormal>                selectedImages.forEach((img, index) =&gt; {</p>
+
+<p class=MsoNormal>                    const imgDiv =
+document.createElement('div');</p>
+
+<p class=MsoNormal>                    imgDiv.className = 'relative';</p>
+
+<p class=MsoNormal>                    imgDiv.innerHTML = `</p>
+
+<p class=MsoNormal>                        &lt;img src=&quot;${img}&quot;
+class=&quot;w-full h-24 object-cover rounded-lg&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;button
+onclick=&quot;removeImage(${index})&quot; class=&quot;absolute -top-2 -right-2
+bg-red-500 text-white rounded-full w-6 h-6 text-xs
+hover:bg-red-600&quot;&gt;×&lt;/button&gt;</p>
+
+<p class=MsoNormal>                    `;</p>
+
+<p class=MsoNormal>                    imagePreview.appendChild(imgDiv);</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Update video preview</p>
+
+<p class=MsoNormal>                const videoPreview =
+document.getElementById('video-preview');</p>
+
+<p class=MsoNormal>                if (selectedVideo) {</p>
+
+<p class=MsoNormal>                    videoPreview.innerHTML = `</p>
+
+<p class=MsoNormal>                        &lt;div
+class=&quot;relative&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;video
+src=&quot;${selectedVideo}&quot; class=&quot;w-full h-32 object-cover
+rounded-lg&quot; controls&gt;&lt;/video&gt;</p>
+
+<p class=MsoNormal>                            &lt;button
+onclick=&quot;removeVideo()&quot; class=&quot;absolute -top-2 -right-2
+bg-red-500 text-white rounded-full w-6 h-6 text-xs
+hover:bg-red-600&quot;&gt;×&lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    `;</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    videoPreview.innerHTML = '';</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Show admin panel and scroll to form</p>
+
+<p class=MsoNormal>               
+document.getElementById('admin-panel').classList.remove('hidden');</p>
+
+<p class=MsoNormal>               
+document.getElementById('news-form').scrollIntoView({ behavior: 'smooth' });</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Update form title and button</p>
+
+<p class=MsoNormal>                document.querySelector('#admin-panel
+h3').textContent = '<span lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1578;&#1581;&#1585;&#1610;&#1585;
+&#1575;&#1604;&#1582;&#1576;&#1585;</span><span dir=LTR></span><span dir=LTR></span>';</p>
+
+<p class=MsoNormal>                document.querySelector('#news-form
+button[type=&quot;submit&quot;]').textContent = '<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1581;&#1601;&#1592;
+&#1575;&#1604;&#1578;&#1593;&#1583;&#1610;&#1604;&#1575;&#1578;</span><span
+dir=LTR></span><span dir=LTR></span>';</p>
+
+<p class=MsoNormal>                document.getElementById('cancel-edit').classList.remove('hidden');</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Delete news</p>
+
+<p class=MsoNormal>        function deleteNews(id) {</p>
+
+<p class=MsoNormal>            if (confirm('<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1607;&#1604; &#1571;&#1606;&#1578;
+&#1605;&#1578;&#1571;&#1603;&#1583; &#1605;&#1606; &#1581;&#1584;&#1601;
+&#1607;&#1584;&#1575; &#1575;&#1604;&#1582;&#1576;&#1585;&#1567;</span><span
+dir=LTR></span><span dir=LTR></span>')) {</p>
+
+<p class=MsoNormal>                newsData.featured = newsData.featured.filter(news
+=&gt; news.id !== id);</p>
+
+<p class=MsoNormal>                newsData.regular =
+newsData.regular.filter(news =&gt; news.id !== id);</p>
+
+<p class=MsoNormal>                saveNewsData();</p>
+
+<p class=MsoNormal>                refreshNewsDisplay();</p>
+
+<p class=MsoNormal>                updateNewsList();</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Refresh news display</p>
+
+<p class=MsoNormal>        function refreshNewsDisplay() {</p>
+
+<p class=MsoNormal>            loadFeaturedNews();</p>
+
+<p class=MsoNormal>            loadRegularNews();</p>
+
+<p class=MsoNormal>            filterNews(currentCategory);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Show article page</p>
+
+<p class=MsoNormal>        function showArticle(newsId) {</p>
+
+<p class=MsoNormal>            const allNews = [...newsData.featured,
+...newsData.regular];</p>
+
+<p class=MsoNormal>            const article = allNews.find(news =&gt; news.id
+=== newsId);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (article) {</p>
+
+<p class=MsoNormal>                document.getElementById('home-page').classList.add('hidden');</p>
+
+<p class=MsoNormal>               
+document.getElementById('article-page').classList.remove('hidden');</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>               
+document.getElementById('article-title').textContent = article.title;</p>
+
+<p class=MsoNormal>                document.getElementById('article-summary').textContent
+= article.summary;</p>
+
+<p class=MsoNormal>               
+document.getElementById('article-content').innerHTML = article.content || '<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1575;&#1604;&#1605;&#1581;&#1578;&#1608;&#1609;
+&#1594;&#1610;&#1585; &#1605;&#1578;&#1608;&#1601;&#1585;
+&#1581;&#1575;&#1604;&#1610;&#1575;&#1611;</span><span dir=LTR></span><span
+dir=LTR></span>.';</p>
+
+<p class=MsoNormal>               
+document.getElementById('article-category').textContent =
+getCategoryName(article.category);</p>
+
+<p class=MsoNormal>               
+document.getElementById('article-time').textContent = article.time;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Display media content</p>
+
+<p class=MsoNormal>                const mediaContainer =
+document.getElementById('article-media');</p>
+
+<p class=MsoNormal>                let mediaHTML = '';</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                if (article.images &amp;&amp;
+article.images.length &gt; 0) {</p>
+
+<p class=MsoNormal>                    if (article.images.length === 1) {</p>
+
+<p class=MsoNormal>                        mediaHTML = `</p>
+
+<p class=MsoNormal>                            &lt;div class=&quot;mb-6&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;img
+src=&quot;${article.images[0]}&quot; alt=&quot;${article.title}&quot;
+class=&quot;w-full max-h-96 object-cover rounded-lg shadow-lg&quot;
+onerror=&quot;this.style.display='none'&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        `;</p>
+
+<p class=MsoNormal>                    } else {</p>
+
+<p class=MsoNormal>                        mediaHTML = `</p>
+
+<p class=MsoNormal>                            &lt;div
+class=&quot;mb-6&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;div class=&quot;grid
+grid-cols-1 md:grid-cols-2 gap-4&quot;&gt;</p>
+
+<p class=MsoNormal>                                    ${article.images.map(img
+=&gt; `</p>
+
+<p class=MsoNormal>                                        &lt;img
+src=&quot;${img}&quot; alt=&quot;${article.title}&quot; class=&quot;w-full h-64
+object-cover rounded-lg shadow-lg cursor-pointer hover:opacity-90
+transition-opacity&quot; onclick=&quot;openImageModal('${img}')&quot;
+onerror=&quot;this.style.display='none'&quot;&gt;</p>
+
+<p class=MsoNormal>                                    `).join('')}</p>
+
+<p class=MsoNormal>                                &lt;/div&gt;</p>
+
+<p class=MsoNormal>                            &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        `;</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                } else if (article.video) {</p>
+
+<p class=MsoNormal>                    mediaHTML = `</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;mb-6&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;video controls
+class=&quot;w-full max-h-96 rounded-lg shadow-lg&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;source
+src=&quot;${article.video}&quot; type=&quot;video/mp4&quot;&gt;</p>
+
+<p class=MsoNormal>                                <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1605;&#1578;&#1589;&#1601;&#1581;&#1603;
+&#1604;&#1575; &#1610;&#1583;&#1593;&#1605; &#1578;&#1588;&#1594;&#1610;&#1604;
+&#1575;&#1604;&#1601;&#1610;&#1583;&#1610;&#1608;</span><span dir=LTR></span><span
+dir=LTR></span>.</p>
+
+<p class=MsoNormal>                            &lt;/video&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    `;</p>
+
+<p class=MsoNormal>                } else if (article.youtubeId) {</p>
+
+<p class=MsoNormal>                    mediaHTML = `</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;mb-6&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;div class=&quot;relative
+w-full&quot; style=&quot;padding-bottom: 56.25%;&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;iframe </p>
+
+<p class=MsoNormal>                                   
+src=&quot;https://www.youtube.com/embed/${article.youtubeId}&quot; </p>
+
+<p class=MsoNormal>                                    class=&quot;absolute
+top-0 left-0 w-full h-full rounded-lg shadow-lg&quot;</p>
+
+<p class=MsoNormal>                                   
+frameborder=&quot;0&quot; </p>
+
+<p class=MsoNormal>                                    allowfullscreen&gt;</p>
+
+<p class=MsoNormal>                                &lt;/iframe&gt;</p>
+
+<p class=MsoNormal>                            &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    `;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                mediaContainer.innerHTML = mediaHTML;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Show home page</p>
+
+<p class=MsoNormal>        function showHome() {</p>
+
+<p class=MsoNormal>            document.getElementById('article-page').classList.add('hidden');</p>
+
+<p class=MsoNormal>           
+document.getElementById('home-page').classList.remove('hidden');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Update news list in admin panel</p>
+
+<p class=MsoNormal>        function updateNewsList() {</p>
+
+<p class=MsoNormal>            const newsList = document.getElementById('news-list');</p>
+
+<p class=MsoNormal>            const allNews = [...newsData.featured,
+...newsData.regular].sort((a, b) =&gt; b.id - a.id);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            newsList.innerHTML = allNews.map(news =&gt; `</p>
+
+<p class=MsoNormal>                &lt;div class=&quot;flex items-center
+justify-between bg-white p-3 rounded-lg mb-2 border&quot;&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;flex-1&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;h5 class=&quot;font-medium
+text-sm text-gray-800&quot;&gt;${news.title}&lt;/h5&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;flex
+items-center space-x-2 space-x-reverse mt-1&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;span class=&quot;text-xs
+px-2 py-1 bg-yellow-100 text-yellow-800
+rounded&quot;&gt;${getCategoryName(news.category)}&lt;/span&gt;</p>
+
+<p class=MsoNormal>                            ${news.featured ? '&lt;span
+class=&quot;text-xs px-2 py-1 bg-green-100 text-green-800 rounded&quot;&gt;<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1605;&#1605;&#1610;&#1586;</span><span
+dir=LTR></span><span dir=LTR></span>&lt;/span&gt;' : ''}</p>
+
+<p class=MsoNormal>                            &lt;span class=&quot;text-xs
+text-gray-500&quot;&gt;${news.time}&lt;/span&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;flex space-x-2
+space-x-reverse&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;button
+onclick=&quot;editNews(${news.id})&quot; class=&quot;text-blue-600
+hover:text-blue-800 text-sm px-2 py-1 rounded hover:bg-blue-50&quot;&gt;</p>
+
+<p class=MsoNormal>                            <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1578;&#1581;&#1585;&#1610;&#1585;</span></p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;button onclick=&quot;deleteNews(${news.id})&quot;
+class=&quot;text-red-600 hover:text-red-800 text-sm px-2 py-1 rounded
+hover:bg-red-50&quot;&gt;</p>
+
+<p class=MsoNormal>                            <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1581;&#1584;&#1601;</span></p>
+
+<p class=MsoNormal>                        &lt;/button&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/div&gt;</p>
+
+<p class=MsoNormal>            `).join('');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Hijri date conversion functions</p>
+
+<p class=MsoNormal>        function isLeapYear(year) {</p>
+
+<p class=MsoNormal>            return (year % 4 === 0 &amp;&amp; year % 100 !==
+0) || (year % 400 === 0);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function getDaysInMonth(month, year) {</p>
+
+<p class=MsoNormal>            const daysInMonth = [31, 28, 31, 30, 31, 30, 31,
+31, 30, 31, 30, 31];</p>
+
+<p class=MsoNormal>            if (month === 1 &amp;&amp; isLeapYear(year)) {</p>
+
+<p class=MsoNormal>                return 29;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            return daysInMonth[month];</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function gregorianToHijri(date) {</p>
+
+<p class=MsoNormal>            // Simple approximation for Hijri date
+conversion</p>
+
+<p class=MsoNormal>            // This is a basic calculation and may not be
+100% accurate</p>
+
+<p class=MsoNormal>            const gregorianYear = date.getFullYear();</p>
+
+<p class=MsoNormal>            const gregorianMonth = date.getMonth();</p>
+
+<p class=MsoNormal>            const gregorianDay = date.getDate();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Calculate days since a known reference point</p>
+
+<p class=MsoNormal>            const referenceDate = new Date(622, 6, 16); //
+July 16, 622 CE (approximate start of Hijri calendar)</p>
+
+<p class=MsoNormal>            const daysDiff = Math.floor((date -
+referenceDate) / (1000 * 60 * 60 * 24));</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Hijri year is approximately 354.37 days</p>
+
+<p class=MsoNormal>            const hijriYear = Math.floor(daysDiff / 354.37)
++ 1;</p>
+
+<p class=MsoNormal>            const remainingDays = daysDiff % 354.37;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Approximate month and day</p>
+
+<p class=MsoNormal>            const hijriMonth = Math.floor(remainingDays /
+29.53) + 1;</p>
+
+<p class=MsoNormal>            const hijriDay = Math.floor(remainingDays %
+29.53) + 1;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            const hijriMonths = [</p>
+
+<p class=MsoNormal>                '<span lang=AR-SA dir=RTL style='font-family:
+"Arial",sans-serif'>&#1605;&#1581;&#1585;&#1605;', '&#1589;&#1601;&#1585;',
+'&#1585;&#1576;&#1610;&#1593; &#1575;&#1604;&#1571;&#1608;&#1604;',
+'&#1585;&#1576;&#1610;&#1593; &#1575;&#1604;&#1579;&#1575;&#1606;&#1610;',
+'&#1580;&#1605;&#1575;&#1583;&#1609;
+&#1575;&#1604;&#1571;&#1608;&#1604;&#1609;',
+'&#1580;&#1605;&#1575;&#1583;&#1609; &#1575;&#1604;&#1579;&#1575;&#1606;&#1610;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>',</p>
+
+<p class=MsoNormal>                '<span lang=AR-SA dir=RTL style='font-family:
+"Arial",sans-serif'>&#1585;&#1580;&#1576;',
+'&#1588;&#1593;&#1576;&#1575;&#1606;', '&#1585;&#1605;&#1590;&#1575;&#1606;',
+'&#1588;&#1608;&#1575;&#1604;', '&#1584;&#1608;
+&#1575;&#1604;&#1602;&#1593;&#1583;&#1577;', '&#1584;&#1608;
+&#1575;&#1604;&#1581;&#1580;&#1577;</span><span dir=LTR></span><span dir=LTR></span>'</p>
+
+<p class=MsoNormal>            ];</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            return {</p>
+
+<p class=MsoNormal>                day: Math.max(1, Math.min(30, hijriDay)),</p>
+
+<p class=MsoNormal>                month: Math.max(1, Math.min(12,
+hijriMonth)),</p>
+
+<p class=MsoNormal>                year: hijriYear,</p>
+
+<p class=MsoNormal>                monthName: hijriMonths[Math.max(0,
+Math.min(11, hijriMonth - 1))]</p>
+
+<p class=MsoNormal>            };</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Update current time and date</p>
+
+<p class=MsoNormal>        function updateTime() {</p>
+
+<p class=MsoNormal>            const now = new Date();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Update time</p>
+
+<p class=MsoNormal>            const timeString =
+now.toLocaleTimeString('ar-EG', {</p>
+
+<p class=MsoNormal>                hour: '2-digit',</p>
+
+<p class=MsoNormal>                minute: '2-digit',</p>
+
+<p class=MsoNormal>                hour12: true</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            const timeElement =
+document.getElementById('current-time');</p>
+
+<p class=MsoNormal>            if (timeElement) {</p>
+
+<p class=MsoNormal>                timeElement.textContent = timeString;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Update date</p>
+
+<p class=MsoNormal>            const dateElement =
+document.getElementById('current-date');</p>
+
+<p class=MsoNormal>            if (dateElement) {</p>
+
+<p class=MsoNormal>                // Gregorian date</p>
+
+<p class=MsoNormal>                const gregorianDate =
+now.toLocaleDateString('ar-EG', {</p>
+
+<p class=MsoNormal>                    year: 'numeric',</p>
+
+<p class=MsoNormal>                    month: 'long',</p>
+
+<p class=MsoNormal>                    day: 'numeric',</p>
+
+<p class=MsoNormal>                    weekday: 'long'</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                // Hijri date (approximation)</p>
+
+<p class=MsoNormal>                const hijriDate = gregorianToHijri(now);</p>
+
+<p class=MsoNormal>                const hijriString = `${hijriDate.day}
+${hijriDate.monthName} ${hijriDate.year} <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1607;&#1600;</span><span dir=LTR></span><span
+dir=LTR></span>`;</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                dateElement.innerHTML = `</p>
+
+<p class=MsoNormal>                    &lt;div&gt;${gregorianDate}&lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;div
+class=&quot;mt-1&quot;&gt;${hijriString}&lt;/div&gt;</p>
+
+<p class=MsoNormal>                `;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Create news card HTML</p>
+
+<p class=MsoNormal>        function createNewsCard(news, isFeatured = false) {</p>
+
+<p class=MsoNormal>            const cardClass = isFeatured ? 'news-card
+bg-white rounded-xl shadow-lg overflow-hidden md:col-span-1' : 'news-card
+bg-white rounded-xl shadow-lg overflow-hidden';</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Create media content</p>
+
+<p class=MsoNormal>            let mediaContent = '';</p>
+
+<p class=MsoNormal>            if (news.images &amp;&amp; news.images.length
+&gt; 0) {</p>
+
+<p class=MsoNormal>                mediaContent = `</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;relative
+mb-4&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;img
+src=&quot;${news.images[0]}&quot; alt=&quot;${news.title}&quot;
+class=&quot;w-full h-48 object-cover rounded-lg&quot;
+onerror=&quot;this.style.display='none'&quot;&gt;</p>
+
+<p class=MsoNormal>                        ${news.images.length &gt; 1 ?
+`&lt;span class=&quot;absolute top-2 right-2 bg-black bg-opacity-60 text-white
+text-xs px-2 py-1 rounded&quot;&gt;+${news.images.length - 1}&lt;/span&gt;` :
+''}</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                `;</p>
+
+<p class=MsoNormal>            } else if (news.video) {</p>
+
+<p class=MsoNormal>                mediaContent = `</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;relative
+mb-4&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;video class=&quot;w-full h-48
+object-cover rounded-lg&quot; controls&gt;</p>
+
+<p class=MsoNormal>                            &lt;source
+src=&quot;${news.video}&quot; type=&quot;video/mp4&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;/video&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;absolute inset-0
+flex items-center justify-center bg-black bg-opacity-30 rounded-lg&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;svg class=&quot;w-12 h-12
+text-white opacity-80&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 24
+24&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;path d=&quot;M8
+5v14l11-7z&quot;/&gt;</p>
+
+<p class=MsoNormal>                            &lt;/svg&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                `;</p>
+
+<p class=MsoNormal>            } else if (news.youtubeId) {</p>
+
+<p class=MsoNormal>                mediaContent = `</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;relative
+mb-4&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;img
+src=&quot;https://img.youtube.com/vi/${news.youtubeId}/maxresdefault.jpg&quot;
+alt=&quot;${news.title}&quot; class=&quot;w-full h-48 object-cover
+rounded-lg&quot; onerror=&quot;this.src='https://img.youtube.com/vi/${news.youtubeId}/hqdefault.jpg'&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;absolute inset-0
+flex items-center justify-center bg-black bg-opacity-30 rounded-lg&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;svg class=&quot;w-12 h-12
+text-red-600&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 24
+24&quot;&gt;</p>
+
+<p class=MsoNormal>                                &lt;path d=&quot;M23.498
+6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505
+0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502
+5.814a3.016 3.016 0 0 0 2.122 2.136C4.495 20.455 12 20.455 12 20.455s7.505 0
+9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24
+12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z&quot;/&gt;</p>
+
+<p class=MsoNormal>                            &lt;/svg&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                `;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            return `</p>
+
+<p class=MsoNormal>                &lt;article class=&quot;${cardClass}&quot;
+data-category=&quot;${news.category}&quot;&gt;</p>
+
+<p class=MsoNormal>                    ${mediaContent}</p>
+
+<p class=MsoNormal>                    &lt;div class=&quot;p-6&quot;&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;flex
+items-center justify-end mb-3&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;span class=&quot;text-xs
+text-gray-500&quot;&gt;${news.time}&lt;/span&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                        &lt;h3 class=&quot;text-lg font-bold
+text-gray-800 mb-3 leading-tight hover:text-green-600 cursor-pointer
+arabic-title&quot; onclick=&quot;showArticle(${news.id})&quot;&gt;</p>
+
+<p class=MsoNormal>                            ${news.title}</p>
+
+<p class=MsoNormal>                        &lt;/h3&gt;</p>
+
+<p class=MsoNormal>                        &lt;p class=&quot;text-gray-600
+text-sm leading-relaxed mb-4 arabic-content&quot;&gt;</p>
+
+<p class=MsoNormal>                            ${news.summary}</p>
+
+<p class=MsoNormal>                        &lt;/p&gt;</p>
+
+<p class=MsoNormal>                        &lt;div class=&quot;flex
+items-center justify-between&quot;&gt;</p>
+
+<p class=MsoNormal>                            &lt;span
+class=&quot;inline-block px-3 py-1 bg-yellow-100 text-yellow-800 text-xs
+rounded-full&quot;&gt;</p>
+
+<p class=MsoNormal>                                ${getCategoryName(news.category)}</p>
+
+<p class=MsoNormal>                            &lt;/span&gt;</p>
+
+<p class=MsoNormal>                            &lt;button
+onclick=&quot;showArticle(${news.id})&quot; class=&quot;text-green-600
+hover:text-green-800 text-sm font-medium&quot;&gt;</p>
+
+<p class=MsoNormal>                                <span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1602;&#1585;&#1571;
+&#1575;&#1604;&#1605;&#1586;&#1610;&#1583;</span><span dir=LTR></span><span
+dir=LTR></span> &#8592;</p>
+
+<p class=MsoNormal>                            &lt;/button&gt;</p>
+
+<p class=MsoNormal>                        &lt;/div&gt;</p>
+
+<p class=MsoNormal>                    &lt;/div&gt;</p>
+
+<p class=MsoNormal>                &lt;/article&gt;</p>
+
+<p class=MsoNormal>            `;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Get category name in Arabic</p>
+
+<p class=MsoNormal>        function getCategoryName(category) {</p>
+
+<p class=MsoNormal>            const categories = {</p>
+
+<p class=MsoNormal>                'local': '<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1605;&#1581;&#1604;&#1610;</span><span
+dir=LTR></span><span dir=LTR></span>',</p>
+
+<p class=MsoNormal>                'africa': '<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1571;&#1601;&#1585;&#1610;&#1602;&#1610;&#1575;</span><span
+dir=LTR></span><span dir=LTR></span>',</p>
+
+<p class=MsoNormal>                'world': '<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1593;&#1575;&#1604;&#1605;&#1610;</span><span
+dir=LTR></span><span dir=LTR></span>',</p>
+
+<p class=MsoNormal>                'sports': '<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1585;&#1610;&#1575;&#1590;&#1577;</span><span
+dir=LTR></span><span dir=LTR></span>',</p>
+
+<p class=MsoNormal>                'economy': '<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1575;&#1602;&#1578;&#1589;&#1575;&#1583;</span><span
+dir=LTR></span><span dir=LTR></span>'</p>
+
+<p class=MsoNormal>            };</p>
+
+<p class=MsoNormal>            return categories[category] || '<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1593;&#1575;&#1605;</span><span
+dir=LTR></span><span dir=LTR></span>';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Filter news by category</p>
+
+<p class=MsoNormal>        function filterNews(category) {</p>
+
+<p class=MsoNormal>            const allCards =
+document.querySelectorAll('[data-category]');</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            allCards.forEach(card =&gt; {</p>
+
+<p class=MsoNormal>                if (category === 'all' || card.dataset.category
+=== category) {</p>
+
+<p class=MsoNormal>                    card.style.display = 'block';</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    card.style.display = 'none';</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Load featured news</p>
+
+<p class=MsoNormal>        function loadFeaturedNews() {</p>
+
+<p class=MsoNormal>            const featuredContainer =
+document.getElementById('featured-news');</p>
+
+<p class=MsoNormal>            featuredContainer.innerHTML =
+newsData.featured.map(news =&gt; createNewsCard(news, true)).join('');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Load regular news</p>
+
+<p class=MsoNormal>        function loadRegularNews() {</p>
+
+<p class=MsoNormal>            const newsContainer =
+document.getElementById('news-grid');</p>
+
+<p class=MsoNormal>            const newsToShow = newsData.regular.slice(0,
+displayedNews);</p>
+
+<p class=MsoNormal>            newsContainer.innerHTML = newsToShow.map(news
+=&gt; createNewsCard(news)).join('');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Load more news</p>
+
+<p class=MsoNormal>        function loadMoreNews() {</p>
+
+<p class=MsoNormal>            displayedNews += 3;</p>
+
+<p class=MsoNormal>            loadRegularNews();</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (displayedNews &gt;= newsData.regular.length)
+{</p>
+
+<p class=MsoNormal>               
+document.getElementById('load-more').style.display = 'none';</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Rich Text Editor Functions</p>
+
+<p class=MsoNormal>        function initRichTextEditor() {</p>
+
+<p class=MsoNormal>            const editor =
+document.getElementById('news-content');</p>
+
+<p class=MsoNormal>            const hiddenTextarea =
+document.getElementById('news-content-hidden');</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Font family change</p>
+
+<p class=MsoNormal>           
+document.getElementById('font-family').addEventListener('change', function() {</p>
+
+<p class=MsoNormal>                editor.style.fontFamily = this.value;</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Font size change</p>
+
+<p class=MsoNormal>           
+document.getElementById('font-size').addEventListener('change', function() {</p>
+
+<p class=MsoNormal>                editor.style.fontSize = this.value;</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Bold button</p>
+
+<p class=MsoNormal>           
+document.getElementById('bold-btn').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('bold');</p>
+
+<p class=MsoNormal>                this.classList.toggle('bg-gray-300');</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Italic button</p>
+
+<p class=MsoNormal>           
+document.getElementById('italic-btn').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('italic');</p>
+
+<p class=MsoNormal>                this.classList.toggle('bg-gray-300');</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Underline button</p>
+
+<p class=MsoNormal>           
+document.getElementById('underline-btn').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('underline');</p>
+
+<p class=MsoNormal>                this.classList.toggle('bg-gray-300');</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Text color</p>
+
+<p class=MsoNormal>           
+document.getElementById('text-color').addEventListener('change', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('foreColor', false,
+this.value);</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Background color</p>
+
+<p class=MsoNormal>           
+document.getElementById('bg-color').addEventListener('change', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('backColor', false,
+this.value);</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Text alignment</p>
+
+<p class=MsoNormal>           
+document.getElementById('align-right').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('justifyRight');</p>
+
+<p class=MsoNormal>                updateAlignmentButtons(this);</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>           
+document.getElementById('align-center').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('justifyCenter');</p>
+
+<p class=MsoNormal>                updateAlignmentButtons(this);</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>           
+document.getElementById('align-left').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('justifyLeft');</p>
+
+<p class=MsoNormal>                updateAlignmentButtons(this);</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Lists</p>
+
+<p class=MsoNormal>           
+document.getElementById('bullet-list').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('insertUnorderedList');</p>
+
+<p class=MsoNormal>                this.classList.toggle('bg-gray-300');</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>           
+document.getElementById('number-list').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('insertOrderedList');</p>
+
+<p class=MsoNormal>                this.classList.toggle('bg-gray-300');</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Clear formatting</p>
+
+<p class=MsoNormal>           
+document.getElementById('clear-format').addEventListener('click', function() {</p>
+
+<p class=MsoNormal>                document.execCommand('removeFormat');</p>
+
+<p class=MsoNormal>                // Reset editor styles</p>
+
+<p class=MsoNormal>                editor.style.fontFamily = 'Doran';</p>
+
+<p class=MsoNormal>                editor.style.fontSize = '14px';</p>
+
+<p class=MsoNormal>                editor.style.textAlign = 'right';</p>
+
+<p class=MsoNormal>                // Reset toolbar buttons</p>
+
+<p class=MsoNormal>               
+document.querySelectorAll('.bg-gray-300').forEach(btn =&gt; {</p>
+
+<p class=MsoNormal>                    btn.classList.remove('bg-gray-300');</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>                document.getElementById('font-family').value
+= 'Doran';</p>
+
+<p class=MsoNormal>                document.getElementById('font-size').value =
+'14px';</p>
+
+<p class=MsoNormal>                document.getElementById('text-color').value
+= '#000000';</p>
+
+<p class=MsoNormal>                document.getElementById('bg-color').value =
+'#ffffff';</p>
+
+<p class=MsoNormal>                editor.focus();</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Update hidden textarea when editor content
+changes</p>
+
+<p class=MsoNormal>            editor.addEventListener('input', function() {</p>
+
+<p class=MsoNormal>                hiddenTextarea.value = this.innerHTML;</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Handle paste to clean up formatting</p>
+
+<p class=MsoNormal>            editor.addEventListener('paste', function(e) {</p>
+
+<p class=MsoNormal>                e.preventDefault();</p>
+
+<p class=MsoNormal>                const text = (e.originalEvent || e).clipboardData.getData('text/plain');</p>
+
+<p class=MsoNormal>                document.execCommand('insertText', false,
+text);</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Add placeholder functionality</p>
+
+<p class=MsoNormal>            editor.addEventListener('focus', function() {</p>
+
+<p class=MsoNormal>                if (this.innerHTML === '' || this.innerHTML
+=== '&lt;br&gt;') {</p>
+
+<p class=MsoNormal>                    this.innerHTML = '';</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            editor.addEventListener('blur', function() {</p>
+
+<p class=MsoNormal>                if (this.innerHTML === '' || this.innerHTML
+=== '&lt;br&gt;') {</p>
+
+<p class=MsoNormal>                    this.innerHTML = '';</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Update alignment button states</p>
+
+<p class=MsoNormal>        function updateAlignmentButtons(activeBtn) {</p>
+
+<p class=MsoNormal>            document.querySelectorAll('#align-right,
+#align-center, #align-left').forEach(btn =&gt; {</p>
+
+<p class=MsoNormal>                btn.classList.remove('bg-gray-300');</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            activeBtn.classList.add('bg-gray-300');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Get plain text from rich text editor</p>
+
+<p class=MsoNormal>        function getEditorPlainText() {</p>
+
+<p class=MsoNormal>            const editor =
+document.getElementById('news-content');</p>
+
+<p class=MsoNormal>            return editor.innerText || editor.textContent ||
+'';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Get HTML content from rich text editor</p>
+
+<p class=MsoNormal>        function getEditorHTMLContent() {</p>
+
+<p class=MsoNormal>            const editor =
+document.getElementById('news-content');</p>
+
+<p class=MsoNormal>            return editor.innerHTML;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        // Set editor content (for editing existing news)</p>
+
+<p class=MsoNormal>        function setEditorContent(htmlContent) {</p>
+
+<p class=MsoNormal>            const editor =
+document.getElementById('news-content');</p>
+
+<p class=MsoNormal>            const hiddenTextarea =
+document.getElementById('news-content-hidden');</p>
+
+<p class=MsoNormal>            editor.innerHTML = htmlContent || '';</p>
+
+<p class=MsoNormal>            hiddenTextarea.value = htmlContent || '';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Initialize the page</p>
+
+<p class=MsoNormal>        function init() {</p>
+
+<p class=MsoNormal>            updateTime();</p>
+
+<p class=MsoNormal>            setInterval(updateTime, 60000); // Update every
+minute</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            loadFeaturedNews();</p>
+
+<p class=MsoNormal>            loadRegularNews();</p>
+
+<p class=MsoNormal>            updateNewsList();</p>
+
+<p class=MsoNormal>            initRichTextEditor();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            // Admin panel toggle</p>
+
+<p class=MsoNormal>           
+document.getElementById('admin-toggle').addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>                const adminPanel =
+document.getElementById('admin-panel');</p>
+
+<p class=MsoNormal>                adminPanel.classList.toggle('hidden');</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            // Media upload event listeners</p>
+
+<p class=MsoNormal>           
+document.getElementById('news-images').addEventListener('change', (e) =&gt; {</p>
+
+<p class=MsoNormal>                handleImageSelection(e.target.files);</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>           
+document.getElementById('news-video').addEventListener('change', (e) =&gt; {</p>
+
+<p class=MsoNormal>                if (e.target.files[0]) {</p>
+
+<p class=MsoNormal>                    handleVideoSelection(e.target.files[0]);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            // News form submission</p>
+
+<p class=MsoNormal>           
+document.getElementById('news-form').addEventListener('submit', (e) =&gt; {</p>
+
+<p class=MsoNormal>                e.preventDefault();</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                const title = document.getElementById('news-title').value.trim();</p>
+
+<p class=MsoNormal>                const summary =
+document.getElementById('news-summary').value.trim();</p>
+
+<p class=MsoNormal>                const content =
+getEditorHTMLContent().trim();</p>
+
+<p class=MsoNormal>                const category = document.getElementById('news-category').value;</p>
+
+<p class=MsoNormal>                const type =
+document.getElementById('news-type').value;</p>
+
+<p class=MsoNormal>                const youtubeLink =
+document.getElementById('youtube-link').value.trim();</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                if (title &amp;&amp; summary &amp;&amp;
+content) {</p>
+
+<p class=MsoNormal>                    // Process YouTube link</p>
+
+<p class=MsoNormal>                    const youtubeId = youtubeLink ?
+extractYouTubeId(youtubeLink) : null;</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    addOrUpdateNews(title, summary, content,
+category, type, selectedImages, selectedVideo, youtubeId);</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    // Clear form and media</p>
+
+<p class=MsoNormal>                   
+document.getElementById('news-form').reset();</p>
+
+<p class=MsoNormal>                    setEditorContent('');</p>
+
+<p class=MsoNormal>                    selectedImages = [];</p>
+
+<p class=MsoNormal>                    selectedVideo = null;</p>
+
+<p class=MsoNormal>                   
+document.getElementById('image-preview').innerHTML = '';</p>
+
+<p class=MsoNormal>                    document.getElementById('video-preview').innerHTML
+= '';</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    // Show success message</p>
+
+<p class=MsoNormal>                    const message = editingNewsId ? '<span
+lang=AR-SA dir=RTL style='font-family:"Arial",sans-serif'>&#1578;&#1605;
+&#1578;&#1581;&#1583;&#1610;&#1579; &#1575;&#1604;&#1582;&#1576;&#1585;
+&#1576;&#1606;&#1580;&#1575;&#1581;!' : '&#1578;&#1605;
+&#1573;&#1590;&#1575;&#1601;&#1577; &#1575;&#1604;&#1582;&#1576;&#1585;
+&#1576;&#1606;&#1580;&#1575;&#1581;</span><span dir=LTR></span><span dir=LTR></span>!';</p>
+
+<p class=MsoNormal>                    alert(message);</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    alert('<span lang=AR-SA dir=RTL
+style='font-family:"Arial",sans-serif'>&#1610;&#1585;&#1580;&#1609;
+&#1605;&#1604;&#1569; &#1580;&#1605;&#1610;&#1593;
+&#1575;&#1604;&#1581;&#1602;&#1608;&#1604;
+&#1575;&#1604;&#1605;&#1591;&#1604;&#1608;&#1576;&#1577;</span><span dir=LTR></span><span
+dir=LTR></span>');</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            // Category tab functionality</p>
+
+<p class=MsoNormal>            const categoryTabs =
+document.querySelectorAll('.category-tab');</p>
+
+<p class=MsoNormal>            categoryTabs.forEach(tab =&gt; {</p>
+
+<p class=MsoNormal>                tab.addEventListener('click', () =&gt; {</p>
+
+<p class=MsoNormal>                    // Remove active class from all tabs</p>
+
+<p class=MsoNormal>                    categoryTabs.forEach(t =&gt; {</p>
+
+<p class=MsoNormal>                        t.classList.remove('active');</p>
+
+<p class=MsoNormal>                        t.classList.add('bg-gray-100',
+'text-gray-700', 'hover:bg-gray-200');</p>
+
+<p class=MsoNormal>                    });</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    // Add active class to clicked tab</p>
+
+<p class=MsoNormal>                    tab.classList.add('active');</p>
+
+<p class=MsoNormal>                    tab.classList.remove('bg-gray-100',
+'text-gray-700', 'hover:bg-gray-200');</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    // Filter news</p>
+
+<p class=MsoNormal>                    currentCategory = tab.dataset.category;</p>
+
+<p class=MsoNormal>                    filterNews(currentCategory);</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            // Load more button</p>
+
+<p class=MsoNormal>           
+document.getElementById('load-more').addEventListener('click', loadMoreNews);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            // Back to home button</p>
+
+<p class=MsoNormal>            document.getElementById('back-to-home').addEventListener('click',
+showHome);</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            // Cancel edit button</p>
+
+<p class=MsoNormal>           
+document.getElementById('cancel-edit').addEventListener('click', cancelEdit);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Start the application</p>
+
+<p class=MsoNormal>        document.addEventListener('DOMContentLoaded', init);</p>
+
+<p class=MsoNormal>    &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;script&gt;(function(){function c(){var
+b=a.contentDocument||a.contentWindow.document;if(b){var
+d=b.createElement('script');d.innerHTML=&quot;window.__CF$cv$params={r:'96c494b9f782f64d',t:'MTc1NDcxNDQ4NS4wMDAwMDA='};var
+a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);&quot;;b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var
+a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else
+if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var
+e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&amp;&amp;(document.onreadystatechange=e,c())}}}})();&lt;/script&gt;&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
